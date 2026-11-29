@@ -5,5 +5,5 @@ pyhton
 pywebview
 pillow pyinstaller
 for compilate it
-cd "the place you put the thing"
+cd "the place you put the thing
 pyinstaller --onefile --windowed --name RobloxClient roblox_client.py
